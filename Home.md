@@ -8,4 +8,3 @@ This API provides server side processing for HotelMotel application which is the
 4. [Installation](https://github.com/hotel-motel/api/wiki/Installation)
 5. [Configuration](https://github.com/hotel-motel/api/wiki/Configuration)
 6. [Run](https://github.com/hotel-motel/api/wiki/Run)
-7. [Customization](https://github.com/hotel-motel/api/wiki/)
