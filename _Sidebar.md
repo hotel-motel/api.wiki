@@ -1,4 +1,6 @@
-<h1 align="center">Document</h1>
+<h1 align="center">
+   Document of API
+</h1>
 
 <p align="center">
     <kbd>
